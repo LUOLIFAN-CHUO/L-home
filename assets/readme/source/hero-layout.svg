@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="416" viewBox="0 0 1200 416" role="img" aria-labelledby="title desc" lang="ja">
+  <title id="title">L-home — ソファを置いても、通れる？</title>
+  <desc id="desc">朱色の L- と、ソファの移動先を赤い破線で示した部屋の挿絵。題字の下に 70 cm の寸法線。</desc>
+  <rect width="1200" height="416" fill="#EADFC8"/>
+  <g id="wordmark" fill="#1C1A17" font-family="'Shippori Mincho', 'Noto Serif CJK JP', serif">
+    <text x="60" y="222" font-size="224" font-weight="700" letter-spacing="-9" fill="#AE3419">L-</text>
+    <text x="282" y="192" font-size="104" font-weight="500" letter-spacing="-1">home</text>
+  </g>
+  <g id="dimension" stroke="#615949" fill="none" stroke-width="1.5">
+    <path d="M286 238H548M286 228V248M548 228V248"/>
+    <rect x="370" y="222" width="94" height="32" fill="#EADFC8" stroke="none"/>
+  </g>
+  <text x="417" y="247" font-size="25" font-weight="500" fill="#615949" text-anchor="middle" font-family="'Shippori Mincho', 'Noto Serif CJK JP', serif">70 cm</text>
+  <g id="promise" font-family="'Shippori Mincho', 'Noto Serif CJK JP', serif" fill="#1C1A17">
+    <text x="70" y="318" font-size="37" font-weight="700" letter-spacing="1">ソファを置いても、通れる？</text>
+    <rect x="72" y="348" width="10" height="10" fill="#AE3419"/>
+    <text x="96" y="363" font-size="25" font-weight="500" letter-spacing="2" fill="#4A4438">間取りシミュレーター</text>
+  </g>
+  <image id="room" x="600" y="16" width="576" height="384" href="room.webp" style="mix-blend-mode:multiply"/>
+</svg>
