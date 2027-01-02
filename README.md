@@ -40,7 +40,27 @@
 
 [index.html](index.html) をダウンロードして、ブラウザで開きます。1 つのファイルで動き、通信はしません。
 
-React と SVG、Canvas で作りました。このリポジトリには、完成版の `index.html` だけを置いています。
+## ソースから動かす
+
+Node.js と npm を用意し、リポジトリのルートで実行します。
+
+```sh
+npm ci
+npm run build
+npm test
+```
+
+ビルド後は次の HTML ファイルをブラウザで直接開けます。
+
+| ファイル | 内容 |
+| --- | --- |
+| `dist/pages/index.html` | 日本語・中国語の間取りエディター |
+| `dist/1K-free.html` | 1K の室内を歩いて見られる 3D 表示（中国語） |
+| `dist/1K-rest.html` | ベッドから見たカーテンの位置と照明の比較（中国語） |
+
+3D 表示では WASD キーか左下のスティックで移動し、画面をドラッグして見回せます。F キーで机側、3 キーで窓側のカーテンを開閉できます。机とベッドの間のロールスクリーンには[クマの絵](src/walk/bears.png)を使っています。
+
+ブラウザのテストを実行する場合は、`npx playwright install chromium` で Chromium をインストールしてから、`npm run test:e2e` と `node tests/japanese.js` を実行します。
 
 > [!NOTE]
 > 間取りは 1K の一例で、壁や設備の位置は概算です。家具を買う前に、実際の寸法を測ってください。

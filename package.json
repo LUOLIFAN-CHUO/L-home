@@ -1,0 +1,23 @@
+{
+  "name": "l-home",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node build.js --serve",
+    "build": "node build.js",
+    "test": "node tests/layout.test.js && node tests/ldk.test.js && node tests/measured.test.js && node tests/walk.test.js",
+    "test:e2e": "npm run build && node tests/browser.js",
+    "format": "prettier --write src tests *.js package.json"
+  },
+  "dependencies": {
+    "lucide-react": "0.511.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.21.5",
+    "playwright": "1.65.2",
+    "prettier": "3.10.2"
+  }
+}
